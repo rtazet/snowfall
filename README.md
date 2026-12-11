@@ -73,6 +73,8 @@ drifts, and existing drifts **melt** in the rain. The menu shows the last readin
 
 [MIT](LICENSE) — use it, change it, share it.
 
+Personal hobby project, not affiliated with any employer.
+
 - Weather mode uses the free [Open-Meteo](https://open-meteo.com) API (no key). Weather data by Open-Meteo.com — please check
   [their terms](https://open-meteo.com/en/terms) (free for non-commercial use with attribution; **commercial use requires one of their subscription plans**; bug reports and feature
   requests for Open-Meteo go to [their GitHub repository](https://github.com/open-meteo/open-meteo)) before building anything bigger on it.
