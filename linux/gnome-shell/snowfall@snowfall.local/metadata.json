@@ -1,0 +1,7 @@
+{
+  "uuid": "snowfall@snowfall.local",
+  "name": "Snowfall",
+  "description": "Pre-New-Year snow: falls over all windows, settles in drifts on window tops and slides off down.",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "version": 1
+}

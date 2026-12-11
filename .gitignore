@@ -1,0 +1,16 @@
+# build output
+Snowfall.app/
+*.exe
+*.obj
+*.pdb
+*.pyc
+__pycache__/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# local logs and settings
+*.log
+settings.ini

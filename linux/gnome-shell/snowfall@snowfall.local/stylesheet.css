@@ -1,0 +1,9 @@
+.snowfall-flake {
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 99px;
+}
+.snowfall-flake-big {
+  background-color: rgba(255, 255, 255, 0.98);
+  border-radius: 99px;
+  border: 1px solid rgba(150, 178, 228, 0.55);
+}
